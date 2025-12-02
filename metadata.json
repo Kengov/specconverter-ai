@@ -1,0 +1,4 @@
+{
+  "name": "SpecConverter AI",
+  "description": "Intelligent garment spec sheet digitizer. Upload a PDF or Image of a measurement table (in inches) and automatically convert all dimensions and description text to centimeters."
+}
